@@ -1,2 +1,2 @@
-Welcome to the Reading wiki!
-{Leskovec06} J. Leskovec, Christos Faloutsos. Sampling from Large Graphs. In Proc. of ACM SIGKDD, 2006. comparison among different graph sampling algorithms; scale-down sampling & back-in-time sampling
+
+* {Leskovec06} J. Leskovec, Christos Faloutsos. Sampling from Large Graphs. In Proc. of ACM SIGKDD, 2006. `comparison among different graph sampling algorithms; scale-down sampling & back-in-time sampling`
