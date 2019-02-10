@@ -1,2 +1,3 @@
+**Prediction in Online Social Networks**
 
-* {Leskovec06} J. Leskovec, Christos Faloutsos. Sampling from Large Graphs. In Proc. of ACM SIGKDD, 2006. `comparison among different graph sampling algorithms; scale-down sampling & back-in-time sampling`
+* {Cheng17}Justin Cheng, Caroline Lo, Jure Leskovec. Predicting Intent Using Activity Logs: How Goal Specificity and Temporal Range Affect User Behavior. In Proc. of WWW (Companion Volume) 2017: 593-601. `Preidcting users' behavior: predicting users' intent of logging in Pinterst`
