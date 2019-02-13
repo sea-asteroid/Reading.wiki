@@ -2,5 +2,12 @@
 
 * {Ajzen_1986} I. Ajzen and T. J. Madden. Prediction of goal-directed behavior: Attitudes, intentions, and perceived behavioral control. J Exp. Soc. Psychol., 1986. `Maybe the first behavior prediction work. Hierarchical regression analyses.`
 
-* {Cheng_17} Justin Cheng, Caroline Lo, Jure Leskovec. Predicting Intent Using Activity Logs: How Goal Specificity and Temporal Range Affect User Behavior. In Proc. of WWW (Companion Volume) 2017: 593-601. `Preidcting users' behavior: predicting users' intent of activities (sessions) on Pinterst. If the activity is goal-specific, whether they plan to take action in short time peroid. Random forest classifier.`
+* {Cheng_17} J. Cheng, C. Lo, J. Leskovec. Predicting Intent Using Activity Logs: How Goal Specificity and Temporal Range Affect User Behavior. In Proc. of WWW (Companion Volume) 2017: 593-601. `Preidcting users' behavior: predicting users' intent of activities (sessions) on Pinterst. If the activity is goal-specific, whether they plan to take action in short time peroid. Random forest classifier.`
+
 * {Lo17} C. Lo, J. Cheng, J. Leskovec. Understanding Online Collection Growth Over Time: A Case Study of Pinterest. Proc. of WWW, 2017.
+
+*{Farseev17} A. Farseev, T. S. Chua. TweetFit: Fusing Multiple Social Media and Sensor Data for Wellness Profile Learning. Proc. of AAAI 2017, 95-101
+
+*{Zhong15}Y. Zhong, N. J. Yuan, W. Zhong, F. Zhang, X. Xie. You Are Where You Go: Inferring Demographic Attributes from Location Check-ins. WSDM 2015: 295-304
+
+ 
