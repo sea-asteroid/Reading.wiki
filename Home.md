@@ -6,8 +6,8 @@
 
 * {Lo17} C. Lo, J. Cheng, J. Leskovec. Understanding Online Collection Growth Over Time: A Case Study of Pinterest. Proc. of WWW, 2017.
 
-*{Farseev17} A. Farseev, T. S. Chua. TweetFit: Fusing Multiple Social Media and Sensor Data for Wellness Profile Learning. Proc. of AAAI 2017, 95-101
+* {Farseev17} A. Farseev, T. S. Chua. TweetFit: Fusing Multiple Social Media and Sensor Data for Wellness Profile Learning. Proc. of AAAI 2017, 95-101
 
-*{Zhong15}Y. Zhong, N. J. Yuan, W. Zhong, F. Zhang, X. Xie. You Are Where You Go: Inferring Demographic Attributes from Location Check-ins. WSDM 2015: 295-304
+* {Zhong15}Y. Zhong, N. J. Yuan, W. Zhong, F. Zhang, X. Xie. You Are Where You Go: Inferring Demographic Attributes from Location Check-ins. WSDM 2015: 295-304
 
  
