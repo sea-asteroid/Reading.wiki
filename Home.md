@@ -10,4 +10,5 @@
 
 * {Zhong15}Y. Zhong, N. J. Yuan, W. Zhong, F. Zhang, X. Xie. You Are Where You Go: Inferring Demographic Attributes from Location Check-ins. WSDM 2015: 295-304
 
+* {Aiello12}Aiello, Luca Maria, Alain Barrat, Rossano Schifanella, Ciro Cattuto, Benjamin Markines, and Filippo Menczer. "Friendship prediction and homophily in social media." ACM Transactions on the Web (TWEB) 6, no. 2 (2012): 9.
  
