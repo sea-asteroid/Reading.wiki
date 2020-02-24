@@ -5,5 +5,9 @@
 * {Li_DASFAA2019}Faming Li, Zhaonian Zou, Jianzhong Li, Yingshu Li, Yubiao Chen:
 Distributed Parallel Structural Hole Detection on Big Graphs. DASFAA (1) 2019: 519-535 `This paper proposed a new denifition of SH spanner in order to apply the statistical independenet random process method for detection. `
 
+* {Xu_InfoSciences2019}Wenzheng Xu, Tong Li, Weifa Liang, Jeffrey Xu Yu, Ning Yang, Shaobing Gao:
+Identifying structural hole spanners to maximally block information propagation. Inf. Sci. 505: 100-126 (2019). `This paper finds the top K SH spanner that removing them will block the maximum numbers of information propagations (Should be noted that previous "Top-k" SH spanners are a set of k vertices whose removal will result in the maximum increase on the mean distance). They proposes approximation algorithms and heuristic algorithm to solve the problem based on information propagation assumptions. `
+
+
 **Evolvement of Social Graph/Roles**
 * {Huang_TKDE2015}Hong Huang, Jie Tang, Lu Liu, Jarder Luo, Xiaoming Fu. Triadic Closure Pattern Analysis and Prediction in Social Networks. IEEE Trans. Knowl. Data Eng. 27(12): 3374-3389 (2015)
