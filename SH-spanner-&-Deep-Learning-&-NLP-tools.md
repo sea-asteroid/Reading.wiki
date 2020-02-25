@@ -12,5 +12,5 @@ Identifying structural hole spanners to maximally block information propagation.
 **Evolvement of Social Graph/Roles**
 * {Huang_TKDE2015}Hong Huang, Jie Tang, Lu Liu, Jarder Luo, Xiaoming Fu. Triadic Closure Pattern Analysis and Prediction in Social Networks. IEEE Trans. Knowl. Data Eng. 27(12): 3374-3389 (2015)
 
-**Taking SH theory as references for other problem **
+**Taking SH theory as references for other problems**
 * {Yang_AAAI2016}Yang Yang, Jia Jia, Boya Wu, Jie Tang. Social Role-Aware Emotion Contagion in Image Social Networks. AAAI 2016: 65-71. `They formualte the problem and define an objective function. For solution, they use gradient decent, comparing with SVM and other kind of classification algorithms. `
