@@ -14,3 +14,7 @@ Identifying structural hole spanners to maximally block information propagation.
 
 **Taking SH theory as references for other problems**
 * {Yang_AAAI2016}Yang Yang, Jia Jia, Boya Wu, Jie Tang. Social Role-Aware Emotion Contagion in Image Social Networks. AAAI 2016: 65-71. `They formualte the problem and define an objective function. For solution, they use gradient decent, comparing with SVM and other kind of classification algorithms. `
+
+
+**Property of SH spanners' Counterparts**
+* {Wang_ICDE2011}Liaoruo Wang, Tiancheng Lou, Jie Tang, John E. Hopcroft: Detecting Community Kernels in Large Social Networks. ICDM 2011: 784-793. `This work highlights the connections between influential users. They mainly considered this phenomenon in the community detection problem and adjusted previous community detection algorithms by inlcuding the densely connected influential users into one community. `
