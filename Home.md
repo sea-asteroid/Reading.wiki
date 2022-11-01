@@ -1,3 +1,6 @@
+**Survey on OSN Security in Nov, 2022**
+*{Li_KBS2022} S. Li, J. Yang, G. Liang et al., SybilFlyover: Heterogeneous graph-based fake account detection model on social networks, Knowledge-Based Systems (2022). `Dataset: http://mib.projects.iit.cnr.it/dataset.html`
+
 **Prediction in Online Social Networks**
 
 * {Ajzen_1986} I. Ajzen and T. J. Madden. Prediction of goal-directed behavior: Attitudes, intentions, and perceived behavioral control. J Exp. Soc. Psychol., 1986. `Maybe the first behavior prediction work. Hierarchical regression analyses.`
