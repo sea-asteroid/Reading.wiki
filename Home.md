@@ -1,4 +1,5 @@
 **Survey on OSN Security in Nov, 2022**
+
 *{Li_KBS2022} S. Li, J. Yang, G. Liang et al., SybilFlyover: Heterogeneous graph-based fake account detection model on social networks, Knowledge-Based Systems (2022). `Dataset: http://mib.projects.iit.cnr.it/dataset.html`
 
 **Prediction in Online Social Networks**
