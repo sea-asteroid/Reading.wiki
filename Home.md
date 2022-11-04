@@ -6,6 +6,10 @@
 content-based social network information is injected into the model using a method based on prompt learning to achieve more
 accurate modeling of the real state of an OSN. Dataset: http://mib.projects.iit.cnr.it/dataset.html`
 
+**2.Pure Classifier**
+*
+ 
+
 **Prediction in Online Social Networks**
 
 * {Ajzen_1986} I. Ajzen and T. J. Madden. Prediction of goal-directed behavior: Attitudes, intentions, and perceived behavioral control. J Exp. Soc. Psychol., 1986. `Maybe the first behavior prediction work. Hierarchical regression analyses.`
