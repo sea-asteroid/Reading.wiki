@@ -7,7 +7,7 @@ content-based social network information is injected into the model using a meth
 accurate modeling of the real state of an OSN. Dataset: http://mib.projects.iit.cnr.it/dataset.html`
 
 **2.Pure Classifier**
-*
+*Mohsen Sayyadiharikandeh, Onur Varol, Kai-Cheng Yang, Alessandro Flammini, Filippo Menczer. Detection of Novel Social Bots by Ensembles of Specialized Classifiers. CIKM 2020: 2725-2732. `Dataset: only Twitter ID and labels. No profile or UGC information.`
  
 
 **Prediction in Online Social Networks**
