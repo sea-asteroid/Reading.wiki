@@ -8,7 +8,10 @@ accurate modeling of the real state of an OSN. Dataset: http://mib.projects.iit.
 
 **2.Pure Classifier**
 * {Sayyadiharikandeh_CIKM2020} Mohsen Sayyadiharikandeh, Onur Varol, Kai-Cheng Yang, Alessandro Flammini, Filippo Menczer. Detection of Novel Social Bots by Ensembles of Specialized Classifiers. CIKM 2020: 2725-2732. `Dataset: only Twitter ID and labels. No profile or UGC information.`
- 
+
+
+**3.Intergative Design
+* {Cresci_} Stefano Cresci, Roberto Di Pietro, Marinella Petrocchi, Angelo Spognardi, and Maurizio Tesconi. 2017. The Paradigm-Shift of Social Spambots: Evidence, Theories, and Tools for the Arms Race. In Proceedings of the 26th International Conference on World Wide Web Companion (WWW '17 Companion).
 
 **Prediction in Online Social Networks**
 
